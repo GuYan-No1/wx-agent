@@ -1,0 +1,11 @@
+# 依赖
+node_modules/
+
+# 登录态与个人数据（绝对不要提交！含 cookie / 浏览器档案 / 解析结果）
+data/
+*.cookie
+login-qr.png
+
+# 系统
+.DS_Store
+*.log

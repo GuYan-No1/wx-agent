@@ -1,0 +1,29 @@
+{
+  "name": "wx-agent",
+  "version": "1.0.0",
+  "description": "通过元宝网页版自动解析微信视频号：给一条分享链接，输出逐字稿 + 核心总结",
+  "main": "pipe.js",
+  "scripts": {
+    "start": "node pipe.js",
+    "status": "node status.js",
+    "login": "node login.js",
+    "qr": "node qr.js",
+    "cookie": "node import_cookie.js"
+  },
+  "keywords": [
+    "wechat",
+    "channels",
+    "video",
+    "transcript",
+    "yuanbao",
+    "playwright",
+    "automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}
